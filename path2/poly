@@ -1,0 +1,9 @@
+type :
+    compile time- method overload
+    run time- method override
+
+ method overload: same method and different signature(type)-happen in same class.
+ method ovveride : upcasting ,downcasting:
+
+
+ List<String> l=new LinkedList<>();
